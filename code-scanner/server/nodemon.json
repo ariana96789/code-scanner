@@ -1,0 +1,4 @@
+{
+  "ignore": ["temp-repos/"],
+  "ext": "js,json"
+}
