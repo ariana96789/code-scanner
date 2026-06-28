@@ -9,8 +9,8 @@ const apiRoutes = require('./src/routes/api');
 
 // ── validate env on startup ────────────────────────────────────────────────
 
-if (!process.env.GROQ_API_KEY) {
-  console.error('ERROR: GROQ_API_KEY is not set. Add it to your .env file.');
+if (!process.env.ANTHROPIC_API_KEY) {
+  console.error('ERROR: ANTHROPIC_API_KEY is not set. Add it to your .env file.');
   process.exit(1);
 }
 
