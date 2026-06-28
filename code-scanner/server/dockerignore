@@ -1,0 +1,6 @@
+node_modules
+temp-repos
+.env
+*.log
+.DS_Store
+nodemon.json
